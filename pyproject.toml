@@ -1,0 +1,43 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "portscanner"
+version = "0.1.0"
+description = "TCP connect port scanner with live banner-based service identification."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Mukasa Matthew" }]
+keywords = ["security", "networking", "port-scanner", "tcp", "banner-grab"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: System :: Networking :: Monitoring",
+]
+dependencies = [
+    "rich>=13.0",
+]
+
+[project.scripts]
+portscanner = "portscanner.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/Mukasa-Matthew/Port-Scanner-Tool"
+Repository = "https://github.com/Mukasa-Matthew/Port-Scanner-Tool"
+Issues = "https://github.com/Mukasa-Matthew/Port-Scanner-Tool/issues"
+Changelog = "https://github.com/Mukasa-Matthew/Port-Scanner-Tool/blob/main/CHANGELOG.md"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/portscanner"]
